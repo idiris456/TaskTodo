@@ -1,0 +1,41 @@
+#mainpage {
+  padding: 30px 0;
+  .mainpage {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    &--option {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    &--tasks,
+    &--done {
+      border: 1px solid #ddd;
+      padding: 15px;
+      height: 300px;
+      overflow: hidden;
+      .scroll-box {
+        overflow-y: auto;
+        max-height: 250px;
+      }
+      .task {
+        border: 1px solid #ccc;
+        padding: 10px;
+        margin-bottom: 10px;
+        &.done {
+          background-color: #e0ffe0;
+        }
+        h3 {
+          margin: 0;
+        }
+        p {
+          margin: 5px 0;
+        }
+        button {
+          margin-right: 10px;
+        }
+      }
+    }
+  }
+}
